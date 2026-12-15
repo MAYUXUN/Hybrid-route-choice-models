@@ -1,0 +1,103 @@
+{
+ "params": {
+  "trim": 5,
+  "max_tort": 2.0,
+  "min_dist": 300.0,
+  "fmin": 2,
+  "n_val": 3,
+  "n_test": 3,
+  "network": "roadnet/data/sf_drive_car_neatfix5b.gpkg",
+  "mapmatch": "mapmatch/output_neatfix5b",
+  "traveltime": "traveltime/output_neatfix5b",
+  "lat_min": 37.708,
+  "movements": null,
+  "turns": "roadnet/data/sf_drive_car_neatfix5b_turns.npz",
+  "out": "attrl/data_city_neatfix5b"
+ },
+ "weekday_trips": 256161,
+ "crop": {
+  "lat_min": 37.708,
+  "links_inside": 24585,
+  "fully_inside": 230199,
+  "clipped": 22992,
+  "outside": 2970
+ },
+ "cleaning": {
+  "trimmed_start": 28521,
+  "trimmed_end": 23896,
+  "uturn": 19104,
+  "loop": 28397,
+  "short": 6203,
+  "tort": 8681,
+  "movement": 0,
+  "kept": 193776
+ },
+ "turns_from_orig": {
+  "transitions": 51687,
+  "found": 51687,
+  "left_chord": 11740,
+  "left_orig": 12209
+ },
+ "links": 17173,
+ "transitions": 51687,
+ "trips_after_pruning": 172374,
+ "dropped_partial_dates": [
+  "2008-06-09",
+  "2008-06-10"
+ ],
+ "split_dates": {
+  "train": [
+   "2008-05-19",
+   "2008-05-20",
+   "2008-05-21",
+   "2008-05-22",
+   "2008-05-23",
+   "2008-05-27",
+   "2008-05-28",
+   "2008-05-29"
+  ],
+  "val": [
+   "2008-05-30",
+   "2008-06-02",
+   "2008-06-03"
+  ],
+  "test": [
+   "2008-06-04",
+   "2008-06-05",
+   "2008-06-06"
+  ]
+ },
+ "split_trips": {
+  "train": 92395,
+  "val": 37200,
+  "test": 37468
+ },
+ "cross_fitting": {
+  "folds": 2,
+  "trips_per_fold": [
+   85813,
+   86561
+  ],
+  "k_cell": 9.308995597864602,
+  "rho": [
+   0.2163715170122785,
+   0.14144807190648043,
+   0.10319362821380731
+  ]
+ },
+ "path_links_p10_50_90": [
+  11.0,
+  26.0,
+  53.0
+ ],
+ "holdout": {
+  "tag": "th",
+  "rule": "train hour < 12; val/test hour >= 12 shuffled (seed 42) 50/50",
+  "split_trips": {
+   "train": 56837,
+   "val": 55113,
+   "test": 55113
+  },
+  "source": "data_city_neatfix5b (date split pooled)"
+ }
+}

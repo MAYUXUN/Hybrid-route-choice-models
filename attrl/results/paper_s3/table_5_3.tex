@@ -1,0 +1,102 @@
+\begin{table}[htbp]
+\centering
+\setlength{\tabcolsep}{3pt} % 默认6pt，改小一半
+\fontsize{8pt}{10pt}\selectfont
+\caption{Parameter estimates (standard errors in parentheses) and model performance comparison across models. }
+
+\label{tab:param_estimates}
+\begin{tabular}{lccccc}
+\toprule
+Parameter 
+ & RL 
+ & RL-LS 
+ & NRL 
+ & \makecell{Res-RL\\$(M=2,\lambda=0.01)$} 
+ & \makecell{ResDGCN-\\RL $(M=2,\lambda=0.01)$} 
+ \\
+\midrule
+$\beta_{\mathrm{TT}}$ 
+ & \makecell{-4.244 \\ (0.008)} 
+ & \makecell{-4.786 \\ (0.008)} 
+ & \makecell{-3.670 \\ (0.020)} 
+ & \makecell{-3.432 \\ (0.009)} 
+ & \makecell{-3.464 \\ (0.009)} 
+ \\
+$\beta_{\mathrm{Spd}}$ 
+ & \makecell{-0.782 \\ (0.005)} 
+ & \makecell{-0.864 \\ (0.004)} 
+ & \makecell{-0.672 \\ (0.006)} 
+ & \makecell{-1.143 \\ (0.006)} 
+ & \makecell{-1.241 \\ (0.006)} 
+ \\
+$\beta_{\mathrm{LT}}$ 
+ & \makecell{-1.911 \\ (0.003)} 
+ & \makecell{-2.091 \\ (0.004)} 
+ & \makecell{-1.485 \\ (0.007)} 
+ & \makecell{-1.581 \\ (0.004)} 
+ & \makecell{-1.523 \\ (0.004)} 
+ \\
+$\beta_{\mathrm{LC}}$ 
+ & \makecell{0.289 \\ (0.003)} 
+ & \makecell{0.377 \\ (0.003)} 
+ & \makecell{0.301 \\ (0.003)} 
+ & \makecell{0.361 \\ (0.003)} 
+ & \makecell{0.318 \\ (0.004)} 
+ \\
+$\beta_{\mathrm{LS}}$ 
+ & -- 
+ & \makecell{-0.170 \\ (0.001)} 
+ & -- 
+ & -- 
+ & -- 
+ \\
+$\gamma_{\mathrm{TT}}$ 
+ & -- 
+ & -- 
+ & \makecell{0.764 \\ (0.007)} 
+ & -- 
+ & -- 
+ \\
+$\gamma_{\mathrm{Spd}}$ 
+ & -- 
+ & -- 
+ & \makecell{-0.134 \\ (0.008)} 
+ & -- 
+ & -- 
+ \\
+$\gamma_{\mathrm{OL}}$ 
+ & -- 
+ & -- 
+ & \makecell{-0.109 \\ (0.001)} 
+ & -- 
+ & -- 
+ \\
+\midrule
+$\alpha$ 
+ & -- & -- & -- & -- & \makecell{0.624 \\ (0.007)} \\
+$\beta$ 
+ & -- & -- & -- & -- & \makecell{0.856 \\ (0.004)} \\
+$\gamma$ 
+ & -- & -- & -- & -- & \makecell{1.520 \\ (0.006)} \\
+\midrule
+Average NLL
+ & 6.149 & 5.984 & 6.047 & 4.386 & 4.329 \\
+Penalty
+ & 0 & 0 & 0 & 20.071 & 16.586 \\
+ED
+ & 0.420 & 0.440 & 0.419 & 0.321 & 0.321 \\
+JSD
+ & 0.052 & 0.051 & 0.053 & 0.039 & 0.038 \\
+BLEU
+ & 0.514 & 0.495 & 0.516 & 0.622 & 0.622 \\
+Number of parameters
+ & 4 & 5 & 7 & 105458 & 1060756 \\
+\bottomrule
+\end{tabular}
+
+
+\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize $^{*}$\,p$\geq$0.01.
+\end{minipage}
+\end{table}

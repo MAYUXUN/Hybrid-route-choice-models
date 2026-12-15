@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\fontsize{8pt}{10pt}\selectfont
+\caption{Model performance of temporal holdout (TH) and destination holdout (DH).}
+\label{tab:holdout}
+\begin{tabular}{llcccc}
+\toprule
+Holdout & Model & Average NLL & ED & JSD & BLEU \\
+\midrule
+TH & RL & 6.178 & 0.412 & 0.052 & 0.519 \\
+ & Res-RL $(M=2,\lambda=0.01)$ & 4.607 & 0.326 & 0.040 & 0.614 \\
+ & ResDGCN-RL $(M=2,\lambda=0.01)$ & \textbf{4.557} & \textbf{0.325} & \textbf{0.039} & \textbf{0.615} \\
+\midrule
+DH & RL & 6.022 & 0.398 & 0.051 & 0.523 \\
+ & Res-RL $(M=2,\lambda=0.01)$ & 4.233 & \textbf{0.293} & \textbf{0.037} & \textbf{0.636} \\
+ & ResDGCN-RL $(M=2,\lambda=0.01)$ & \textbf{4.196} & 0.295 & \textbf{0.037} & 0.635 \\
+\bottomrule
+\end{tabular}
+\end{table}

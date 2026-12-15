@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+# written by attrl/setup_data.py (joined / copied from the files in the repository)
+attrl/data_city_neatfix5b/feats.npz
+attrl/data_city_neatfix5b_th/feats.npz
+attrl/data_city_neatfix5b_th/line_emb.npz
+attrl/data_city_neatfix5b_th/links.csv
+attrl/data_city_neatfix5b_th/net.npz
+attrl/data_city_neatfix5b_dh42/feats.npz
+attrl/data_city_neatfix5b_dh42/line_emb.npz
+attrl/data_city_neatfix5b_dh42/links.csv
+attrl/data_city_neatfix5b_dh42/net.npz
+attrl/results/paper_s3/build.log

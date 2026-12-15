@@ -1,0 +1,5 @@
+﻿run,model,M,lambda_ei,parameter,estimate,std_error,t_value,p_value,sig,n_train,n_used,epoch,hessian_min_eig,grad_at_estimate
+city_neatfix5b_dh42/rl,RL,,,w_tt,-4.27062,0.00706,-604.94,0.0,***,116956,58694,9,15690.0,-3630.0
+city_neatfix5b_dh42/rl,RL,,,w_spd,-0.78912,0.00454,-173.81,0.0,***,116956,58694,9,15690.0,1273.0
+city_neatfix5b_dh42/rl,RL,,,w_turn,-1.89943,0.0031,-612.38,0.0,***,116956,58694,9,15690.0,858.8
+city_neatfix5b_dh42/rl,RL,,,const,0.29314,0.00271,108.12,0.0,***,116956,58694,9,15690.0,-4953.0

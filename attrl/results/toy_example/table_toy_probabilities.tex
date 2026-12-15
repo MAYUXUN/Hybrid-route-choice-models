@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\fontsize{8pt}{10pt}\selectfont
+\caption{Choice probabilities before and after removing link $4 \rightarrow 5$, where the values in parentheses indicate the relative increase. Notice that the change rates of Paths 1 and 4 in Res-RL are identical. This is due to the missing cross-effect capability. On the other hand, ResDGCN-RL accurately predicts all cases.}
+\label{tab:toy_prob}
+\begin{tabular}{ccccccccc}
+\toprule
+\multirow{3}{*}{Paths} & \multicolumn{2}{c}{\multirow{2}{*}{Observed choice probability}} & \multicolumn{6}{c}{Predicted choice probability} \\
+\cmidrule(lr){4-9}
+ & & & \multicolumn{2}{c}{RL} & \multicolumn{2}{c}{Res-RL} & \multicolumn{2}{c}{ResDGCN-RL} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+ & Before & After & Before & After & Before & After & Before & After \\
+\midrule
+Path 1 & 19.00\% & \makecell{25.00\% \\ (+31.58\%)} & 25.00\% & \makecell{33.33\% \\ (+33.33\%)} & 20.62\% & \makecell{23.38\% \\ (+13.43\%)} & 19.00\% & \makecell{25.00\% \\ (+31.58\%)} \\
+Path 2 & 14.00\% & \makecell{24.00\% \\ (+71.43\%)} & 25.00\% & \makecell{33.33\% \\ (+33.33\%)} & 14.00\% & \makecell{24.00\% \\ (+71.43\%)} & 14.00\% & \makecell{24.00\% \\ (+71.43\%)} \\
+Path 4 & 48.00\% & \makecell{51.00\% \\ (+6.25\%)} & 25.00\% & \makecell{33.33\% \\ (+33.33\%)} & 46.38\% & \makecell{52.62\% \\ (+13.43\%)} & 48.00\% & \makecell{51.00\% \\ (+6.25\%)} \\
+\bottomrule
+\end{tabular}
+\end{table}

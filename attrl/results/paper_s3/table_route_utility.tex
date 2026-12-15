@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\fontsize{8pt}{10pt}\selectfont
+\caption{Systematic and total utility for two routes.}
+\label{tab:traj2}
+\begin{tabular}{llccc}
+\toprule
+Route & Component & RL & \makecell{Res-RL \\ $(M=2,\lambda=0.01)$}  & \makecell{ResDGCN-RL \\ $(M=2,\lambda=0.01)$} \\
+\midrule
+\multirow{2}{*}{Route predicted by RL}  & Systematic utility & -20.398 & -17.362 & -18.487 \\
+                      & Total instantaneous utility & -20.398 & -19.952 & -18.079 \\
+\midrule
+\multirow{2}{*}{Most frequent trajectory}  & Systematic utility & -21.083 & -17.862 & -19.051 \\
+                      & Total instantaneous utility & -21.083 & -18.415 & -16.504 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,64 @@
+\begin{table}[htbp]
+\centering
+\setlength{\tabcolsep}{3pt} % 默认6pt，改小一半
+\fontsize{8pt}{10pt}\selectfont
+\caption{Parameter estimates (standard errors in parentheses) and model performance comparison across models of temporal holdout.}
+
+\label{tab:param_estimates_th}
+\begin{tabular}{lccc}
+\toprule
+Parameter 
+ & RL 
+ & \makecell{Res-RL\\$(M=2,\lambda=0.01)$} 
+ & \makecell{ResDGCN-\\RL $(M=2,\lambda=0.01)$} 
+ \\
+\midrule
+$\beta_{\mathrm{TT}}$ 
+ & \makecell{-4.503 \\ (0.011)} 
+ & \makecell{-3.811 \\ (0.012)} 
+ & \makecell{-3.890 \\ (0.013)} 
+ \\
+$\beta_{\mathrm{Spd}}$ 
+ & \makecell{-0.719 \\ (0.006)} 
+ & \makecell{-1.047 \\ (0.007)} 
+ & \makecell{-1.099 \\ (0.007)} 
+ \\
+$\beta_{\mathrm{LT}}$ 
+ & \makecell{-1.921 \\ (0.005)} 
+ & \makecell{-1.579 \\ (0.005)} 
+ & \makecell{-1.548 \\ (0.005)} 
+ \\
+$\beta_{\mathrm{LC}}$ 
+ & \makecell{0.280 \\ (0.004)} 
+ & \makecell{0.352 \\ (0.004)} 
+ & \makecell{0.311 \\ (0.004)} 
+ \\
+\midrule
+$\alpha$ 
+ & -- & -- & \makecell{0.741 \\ (0.011)} \\
+$\beta$ 
+ & -- & -- & \makecell{0.842 \\ (0.006)} \\
+$\gamma$ 
+ & -- & -- & \makecell{1.417 \\ (0.008)} \\
+\midrule
+Average NLL
+ & 6.178 & 4.607 & 4.557 \\
+Penalty
+ & 0 & 20.409 & 17.634 \\
+ED
+ & 0.412 & 0.326 & 0.325 \\
+JSD
+ & 0.052 & 0.040 & 0.039 \\
+BLEU
+ & 0.519 & 0.614 & 0.615 \\
+Number of parameters
+ & 4 & 105458 & 1060756 \\
+\bottomrule
+\end{tabular}
+
+
+\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize $^{*}$\,p$\geq$0.01.
+\end{minipage}
+\end{table}

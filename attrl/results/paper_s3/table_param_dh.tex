@@ -1,0 +1,64 @@
+\begin{table}[htbp]
+\centering
+\setlength{\tabcolsep}{3pt} % 默认6pt，改小一半
+\fontsize{8pt}{10pt}\selectfont
+\caption{Parameter estimates (standard errors in parentheses) and model performance comparison across models of destination holdout.}
+
+\label{tab:param_estimates_dh}
+\begin{tabular}{lccc}
+\toprule
+Parameter 
+ & RL 
+ & \makecell{Res-RL\\$(M=2,\lambda=0.01)$} 
+ & \makecell{ResDGCN-\\RL $(M=2,\lambda=0.01)$} 
+ \\
+\midrule
+$\beta_{\mathrm{TT}}$ 
+ & \makecell{-4.271 \\ (0.007)} 
+ & \makecell{-3.075 \\ (0.007)} 
+ & \makecell{-3.050 \\ (0.008)} 
+ \\
+$\beta_{\mathrm{Spd}}$ 
+ & \makecell{-0.789 \\ (0.005)} 
+ & \makecell{-1.157 \\ (0.005)} 
+ & \makecell{-1.319 \\ (0.005)} 
+ \\
+$\beta_{\mathrm{LT}}$ 
+ & \makecell{-1.899 \\ (0.003)} 
+ & \makecell{-1.572 \\ (0.003)} 
+ & \makecell{-1.491 \\ (0.003)} 
+ \\
+$\beta_{\mathrm{LC}}$ 
+ & \makecell{0.293 \\ (0.003)} 
+ & \makecell{0.312 \\ (0.003)} 
+ & \makecell{0.240 \\ (0.003)} 
+ \\
+\midrule
+$\alpha$ 
+ & -- & -- & \makecell{0.391 \\ (0.006)} \\
+$\beta$ 
+ & -- & -- & \makecell{0.891 \\ (0.004)} \\
+$\gamma$ 
+ & -- & -- & \makecell{1.719 \\ (0.004)} \\
+\midrule
+Average NLL
+ & 6.022 & 4.233 & 4.196 \\
+Penalty
+ & 0 & 20.723 & 16.521 \\
+ED
+ & 0.398 & 0.293 & 0.295 \\
+JSD
+ & 0.051 & 0.037 & 0.037 \\
+BLEU
+ & 0.523 & 0.636 & 0.635 \\
+Number of parameters
+ & 4 & 105458 & 1060756 \\
+\bottomrule
+\end{tabular}
+
+
+\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize $^{*}$\,p$\geq$0.01.
+\end{minipage}
+\end{table}

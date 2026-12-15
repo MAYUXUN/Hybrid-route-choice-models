@@ -1,0 +1,12 @@
+{
+  "run": "city_neatfix5b/resrl_lam0.8",
+  "ckpt": "best.pt",
+  "epoch": 1,
+  "split": 2,
+  "n": 37468,
+  "ED": 0.39158653343615557,
+  "ED_own_ref_only_trips": 35216,
+  "reached_dest": 1.0,
+  "max_steps": 200,
+  "time_s": 65
+}

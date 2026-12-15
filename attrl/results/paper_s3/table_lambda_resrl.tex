@@ -1,0 +1,58 @@
+\begin{table}[htbp]
+\centering
+\setlength{\tabcolsep}{3pt}
+\fontsize{7pt}{9pt}\selectfont
+\caption{Systematic component parameter estimates (standard errors in parentheses) and performance comparison across Res-RL models with different penalty coefficients.}
+\label{tab:param_estimates_rl}
+\begin{tabular}{lcccccc}
+\toprule
+Parameter
+ & \makecell{Res\text{-}RL\\$(M=2,\lambda=0.01)$}
+ & \makecell{Res\text{-}RL\\$(M=2,\lambda=0.4)$}
+ & \makecell{Res\text{-}RL\\$(M=2,\lambda=0.8)$}
+ & \makecell{Res\text{-}RL\\$(M=2,\lambda=1.2)$}
+ & \makecell{Res\text{-}RL\\$(M=2,\lambda=1.6)$}
+ & \makecell{Res\text{-}RL\\$(M=2,\lambda=2)$} \\
+\midrule
+$\beta_{\mathrm{TT}}$
+ & \makecell{-3.432 \\ (0.009)}
+ & \makecell{-4.196 \\ (0.008)}
+ & \makecell{-4.245 \\ (0.008)}
+ & \makecell{-4.249 \\ (0.008)}
+ & \makecell{-4.251 \\ (0.008)}
+ & \makecell{-4.264 \\ (0.008)} \\
+$\beta_{\mathrm{Spd}}$
+ & \makecell{-1.143 \\ (0.006)}
+ & \makecell{-0.886 \\ (0.005)}
+ & \makecell{-0.789 \\ (0.005)}
+ & \makecell{-0.784 \\ (0.005)}
+ & \makecell{-0.783 \\ (0.005)}
+ & \makecell{-0.776 \\ (0.005)} \\
+$\beta_{\mathrm{LT}}$
+ & \makecell{-1.581 \\ (0.004)}
+ & \makecell{-1.800 \\ (0.004)}
+ & \makecell{-1.894 \\ (0.004)}
+ & \makecell{-1.906 \\ (0.004)}
+ & \makecell{-1.911 \\ (0.004)}
+ & \makecell{-1.913 \\ (0.004)} \\
+$\beta_{\mathrm{LC}}$
+ & \makecell{0.361 \\ (0.003)}
+ & \makecell{0.327 \\ (0.003)}
+ & \makecell{0.291 \\ (0.003)}
+ & \makecell{0.287 \\ (0.003)}
+ & \makecell{0.285 \\ (0.003)}
+ & \makecell{0.282 \\ (0.003)} \\
+ \midrule
+Average NLL
+ & 4.386 & 5.383 & 5.784 & 5.967 & 6.061 & 6.106 \\
+Penalty
+ & 20.071 & 1.334 & 0.482 & 0.218 & 0.109 & 0.073 \\
+ Number of parameters & \multicolumn{6}{c}{105{,}458} \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize  $^{*}$\,p$\geq$0.01.
+\end{minipage}
+\end{table}

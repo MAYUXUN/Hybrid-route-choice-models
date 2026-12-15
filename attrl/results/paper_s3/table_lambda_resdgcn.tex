@@ -1,0 +1,58 @@
+\begin{table}[htbp]
+\centering
+\setlength{\tabcolsep}{3pt}
+\fontsize{7pt}{9pt}\selectfont
+\caption{Systematic component parameter estimates (standard errors in parentheses) and performance comparison across ResDGCN-RL models with different penalty coefficients.}
+\label{tab:param_estimates_resdgcnrl}
+\begin{tabular}{lcccccc}
+\toprule
+Parameter
+ & \makecell{ResDGCN\text{-}RL\\$(M=2,\lambda=0.01)$}
+ & \makecell{ResDGCN\text{-}RL\\$(M=2,\lambda=0.4)$}
+ & \makecell{ResDGCN\text{-}RL\\$(M=2,\lambda=0.8)$}
+ & \makecell{ResDGCN\text{-}RL\\$(M=2,\lambda=1.2)$}
+ & \makecell{ResDGCN\text{-}RL\\$(M=2,\lambda=1.6)$}
+ & \makecell{ResDGCN\text{-}RL\\$(M=2,\lambda=2)$} \\
+\midrule
+$\beta_{\mathrm{TT}}$
+ & \makecell{-3.464 \\ (0.009)}
+ & \makecell{-4.137 \\ (0.009)}
+ & \makecell{-4.157 \\ (0.008)}
+ & \makecell{-4.175 \\ (0.008)}
+ & \makecell{-4.223 \\ (0.008)}
+ & \makecell{-4.240 \\ (0.008)} \\
+$\beta_{\mathrm{Spd}}$
+ & \makecell{-1.241 \\ (0.006)}
+ & \makecell{-0.948 \\ (0.006)}
+ & \makecell{-0.955 \\ (0.006)}
+ & \makecell{-0.971 \\ (0.005)}
+ & \makecell{-0.869 \\ (0.005)}
+ & \makecell{-0.840 \\ (0.005)} \\
+$\beta_{\mathrm{LT}}$
+ & \makecell{-1.523 \\ (0.004)}
+ & \makecell{-1.730 \\ (0.004)}
+ & \makecell{-1.783 \\ (0.004)}
+ & \makecell{-1.814 \\ (0.004)}
+ & \makecell{-1.862 \\ (0.004)}
+ & \makecell{-1.881 \\ (0.004)} \\
+$\beta_{\mathrm{LC}}$
+ & \makecell{0.318 \\ (0.004)}
+ & \makecell{0.290 \\ (0.003)}
+ & \makecell{0.309 \\ (0.003)}
+ & \makecell{0.327 \\ (0.003)}
+ & \makecell{0.303 \\ (0.003)}
+ & \makecell{0.297 \\ (0.003)} \\
+ \midrule
+Average NLL
+ & 4.329 & 5.141 & 5.419 & 5.542 & 5.727 & 5.819 \\
+Penalty
+ & 16.586 & 1.515 & 0.790 & 0.490 & 0.415 & 0.311 \\
+ Number of parameters & \multicolumn{6}{c}{1{,}060{,}756} \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize  $^{*}$\,p$\geq$0.01.
+\end{minipage}
+\end{table}
