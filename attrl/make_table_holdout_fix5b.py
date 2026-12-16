@@ -45,7 +45,7 @@ def cell(m, p, with_se=True):
 
 import argparse
 ap = argparse.ArgumentParser()
-ap.add_argument("--resdgcn-run", default="resdgcn_lam0.01_full50", help="12-15: s3_resdgcn_lam0.01")
+ap.add_argument("--resdgcn-run", default="resdgcn_lam0.01_full50", help="12-15: resdgcn_lam0.01")
 ap.add_argument("--outdir", default=os.path.join("results", "holdout_fix5b_full50"))
 A_ = ap.parse_args()
 MODELS[-1] = (MODELS[-1][0], A_.resdgcn_run)

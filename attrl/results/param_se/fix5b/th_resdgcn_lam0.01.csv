@@ -1,0 +1,10 @@
+﻿run,model,M,lambda_ei,parameter,estimate,std_error,t_value,p_value,sig,n_train,n_used,epoch,hessian_min_eig,grad_at_estimate
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,w_tt,-3.88974,0.01257,-309.57,0.0,***,56837,28391,40,2658.0,-5017.0
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,w_spd,-1.09906,0.00714,-153.88,0.0,***,56837,28391,40,2658.0,2255.0
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,w_turn,-1.54792,0.0046,-336.39,0.0,***,56837,28391,40,2658.0,-713.4
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,const,0.3113,0.00426,73.04,0.0,***,56837,28391,40,2658.0,-3324.0
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,logit_alpha,-0.64757,0.01923,-33.68,1.22e-248,***,56837,28391,40,2658.0,398.5
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,logit_beta,-0.52046,0.00861,-60.46,0.0,***,56837,28391,40,2658.0,558.8
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,alpha,0.74139,0.01051,70.53,0.0,***,56837,28391,40,2658.0,
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,beta,0.84188,0.00588,143.11,0.0,***,56837,28391,40,2658.0,
+city_neatfix5b_th/resdgcn_lam0.01,ResDGCN-RL,2,0.01,gamma,1.41672,0.00816,173.71,0.0,***,56837,28391,40,2658.0,

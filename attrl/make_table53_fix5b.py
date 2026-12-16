@@ -58,7 +58,7 @@ def main():
     import argparse
     global OUT
     ap = argparse.ArgumentParser()
-    ap.add_argument("--resdgcn-run", default="resdgcn_lam0.01", help="12-15: s3_resdgcn_lam0.01 (alpha+beta+gamma = 3)")
+    ap.add_argument("--resdgcn-run", default="resdgcn_lam0.01", help="12-15: resdgcn_lam0.01 (alpha+beta+gamma = 3)")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args()
     OUT = a.out if os.path.isabs(a.out) else os.path.join(HERE, a.out)

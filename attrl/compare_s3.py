@@ -1,4 +1,5 @@
 """Constrained (alpha + beta + gamma = 3, runs s3_*) vs unconstrained ResDGCN-RL, every pair that exists (user 12-15).
+In this repository the constrained runs are named resdgcn* and the unconstrained runs (not included) free_resdgcn*.
 
 Pairs: main lambda = 0.01; holdouts th / dh42 (unconstrained = the 50-epoch _full50 runs); lambda 0.4-2; lambda = 0,
 M = 1-5 (s3_ = exact rescaling of the unconstrained run, rescale_abg_sum3.py: NLL must be identical).
@@ -11,11 +12,11 @@ import rcm
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = "city_neatfix5b"
-PAIRS = [("Main (M=2, λ=0.01)", f"{P}/resdgcn_lam0.01", f"{P}/s3_resdgcn_lam0.01"),
-         ("Holdout TH (λ=0.01)", f"{P}_th/resdgcn_lam0.01_full50", f"{P}_th/s3_resdgcn_lam0.01"),
-         ("Holdout DH (λ=0.01)", f"{P}_dh42/resdgcn_lam0.01_full50", f"{P}_dh42/s3_resdgcn_lam0.01")]
-PAIRS += [(f"λ={l}", f"{P}/resdgcn_lam{l}", f"{P}/s3_resdgcn_lam{l}") for l in ("0.4", "0.8", "1.2", "1.6", "2")]
-PAIRS += [(f"λ=0, M={m} (rescaled)", f"{P}/resdgcn" + ("" if m == 2 else f"_m{m}"), f"{P}/s3_resdgcn" + ("" if m == 2 else f"_m{m}"))
+PAIRS = [("Main (M=2, λ=0.01)", f"{P}/free_resdgcn_lam0.01", f"{P}/resdgcn_lam0.01"),
+         ("Holdout TH (λ=0.01)", f"{P}_th/free_resdgcn_lam0.01_full50", f"{P}_th/resdgcn_lam0.01"),
+         ("Holdout DH (λ=0.01)", f"{P}_dh42/free_resdgcn_lam0.01_full50", f"{P}_dh42/resdgcn_lam0.01")]
+PAIRS += [(f"λ={l}", f"{P}/free_resdgcn_lam{l}", f"{P}/resdgcn_lam{l}") for l in ("0.4", "0.8", "1.2", "1.6", "2")]
+PAIRS += [(f"λ=0, M={m} (rescaled)", f"{P}/free_resdgcn" + ("" if m == 2 else f"_m{m}"), f"{P}/resdgcn" + ("" if m == 2 else f"_m{m}"))
           for m in (1, 2, 3, 4, 5)]
 
 

@@ -47,7 +47,7 @@ def main():
     ap.add_argument("--variant", default="", help="run-name suffix, e.g. lam0.01 -> <model>_lam0.01[_m<M>]")
     ap.add_argument("--with-ed", action="store_true", help="also the ED panel (default: NLL only, user 12-10)")
     ap.add_argument("--per-trip", action="store_true", help="y = average NLL per trip (as Table 5.3) instead of the sum")
-    ap.add_argument("--dgcn-base", default="resdgcn", help="ResDGCN-RL run base name, e.g. s3_resdgcn (the alpha + beta + gamma = 3 rescaled lambda = 0 runs)")
+    ap.add_argument("--dgcn-base", default="resdgcn", help="ResDGCN-RL run base name, e.g. resdgcn (the alpha + beta + gamma = 3 rescaled lambda = 0 runs)")
     a = ap.parse_args()
     global PRE, VARIANT, NEED_ED
     PRE, VARIANT, NEED_ED = a.prefix, a.variant, a.with_ed

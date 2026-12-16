@@ -18,7 +18,7 @@ PARAMS = [(r"$\beta_{\mathrm{TT}}$", "w_tt"), (r"$\beta_{\mathrm{Spd}}$", "w_spd
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--model", default="resrl", choices=list(NAME))
-    ap.add_argument("--stem", default="", help="run name stem (default = --model); 12-15: s3_resdgcn")
+    ap.add_argument("--stem", default="", help="run name stem (default = --model); 12-15: resdgcn")
     a = ap.parse_args()
     stem = a.stem or a.model
     head, cap, label = NAME[a.model]

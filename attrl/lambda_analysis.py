@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "results", "lambda")
 PRE = "city"
 LAMS = None          # --lams: the lambdas to include (None = every run found)
-BASE = "resdgcn"     # --run-base: runs <base>_lam<lambda> (12-15: s3_resdgcn = alpha+beta+gamma = 3)
+BASE = "resdgcn"     # --run-base: runs <base>_lam<lambda> (12-15: resdgcn = alpha+beta+gamma = 3)
 
 
 def runs():
@@ -66,7 +66,7 @@ def main():
     ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--groups", type=int, default=0, help="test (date,hour) chunks for the residual stats (0 = all)")
     ap.add_argument("--lams", default="", help="comma list of lambdas to include, e.g. 0.01,0.4,0.8,1.2,1.6,2 (default all)")
-    ap.add_argument("--run-base", default="resdgcn", help="run name stem, e.g. s3_resdgcn (alpha+beta+gamma = 3)")
+    ap.add_argument("--run-base", default="resdgcn", help="run name stem, e.g. resdgcn (alpha+beta+gamma = 3)")
     ap.add_argument("--prefix", default="city", help="runs/<prefix>/...; output results/lambda (city) or results/lambda_<prefix>")
     a = ap.parse_args()
     global OUT, PRE, LAMS, BASE
@@ -113,8 +113,8 @@ def main():
         ck = t.load(os.path.join(HERE, run, "best.pt"), map_location="cpu", weights_only=False)
         sd = ck["model"]
         row["best_epoch"] = ck.get("epoch")
-        hist = [json.loads(l) for l in open(os.path.join(HERE, run, "history.jsonl"))]
-        row["epochs_run"] = len(hist)
+        hp = os.path.join(HERE, run, "history.jsonl")
+        row["epochs_run"] = sum(1 for _ in open(hp)) if os.path.exists(hp) else np.nan
         row["val_nll"] = ck["best"]["val"] if isinstance(ck.get("best"), dict) else np.nan
         w = sd["feature_weight"].numpy()
         for j, nm in enumerate(["w_tt", "w_spd", "w_turn", "w_const"]):
