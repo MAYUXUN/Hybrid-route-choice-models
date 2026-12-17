@@ -1,8 +1,6 @@
 # Incorporating Graph Neural Networks into Route Choice Models
 
-This repository contains the code and trained models for **Res-RL** and **ResDGCN-RL**. For details of the proposed models, please refer to:
-
-Ma, Y., & Seo, T. (2025). Incorporating graph neural network into route choice model. *arXiv preprint arXiv:2503.02315*. https://arxiv.org/abs/2503.02315
+This repository contains the code and trained models for **Res-RL** and **ResDGCN-RL**.
 ## Quick start
 
 With Python and PyTorch installed, run the toy example from the repository root. It compares route choice probabilities before and after a link removal and requires no taxi data.
